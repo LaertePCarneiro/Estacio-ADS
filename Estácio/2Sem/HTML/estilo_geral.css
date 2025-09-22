@@ -1,0 +1,118 @@
+/* estilo_geral.css */
+
+/* Define a cor de fundo da página e a fonte padrão */
+body {
+    background: linear-gradient(to right, #f0f8ff, #e6e6fa); /* Gradiente de fundo */
+    font-family: Arial, sans-serif; /* Fonte padrão */
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove preenchimento padrão */
+}
+
+/* Estiliza o cabeçalho principal */
+header {
+    background-color: #4682b4; /* Cor de fundo azul */
+    color: white; /* Cor do texto branca */
+    text-align: center; /* Centraliza o texto */
+    padding: 20px; /* Espaçamento interno */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Sombra abaixo do cabeçalho */
+}
+
+/* Estiliza a seção principal */
+main {
+    padding: 20px; /* Espaçamento interno */
+}
+
+/* Estiliza a imagem com borda e arredondamento */
+img {
+    width: 300px; /* Largura da imagem */
+    border: 5px solid #ccc; /* Borda cinza */
+    border-radius: 10px; /* Cantos arredondados */
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.3); /* Sombra ao redor da imagem */
+    transition: transform 0.3s ease; /* Transição suave ao aplicar transformação */
+}
+
+/* Aplica efeito ao passar o mouse sobre a imagem */
+img:hover {
+    transform: scale(1.05); /* Aumenta levemente a imagem */
+}
+
+/* Estiliza a tabela */
+table {
+    width: 100%; /* Ocupa toda a largura disponível */
+    border-collapse: collapse; /* Remove espaçamento entre células */
+    margin-top: 20px; /* Espaço acima da tabela */
+}
+
+/* Estiliza cabeçalhos da tabela */
+th {
+    background-color: #6a5acd; /* Cor de fundo roxa */
+    color: white; /* Cor do texto branca */
+    padding: 10px; /* Espaçamento interno */
+}
+
+/* Estiliza células da tabela */
+td {
+    border: 1px solid #ddd; /* Borda leve */
+    padding: 10px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o texto */
+}
+
+/* Aplica zebra striping nas linhas da tabela */
+tr:nth-child(even) {
+    background-color: #f2f2f2; /* Cor de fundo alternada */
+}
+
+/* Estiliza o rodapé */
+footer {
+    background-color: #4682b4; /* Cor de fundo azul */
+    color: white; /* Cor do texto branca */
+    text-align: center; /* Centraliza o texto */
+    padding: 10px; /* Espaçamento interno */
+    position: relative; /* Posição relativa */
+    bottom: 0; /* Alinha ao fundo */
+    width: 100%; /* Ocupa toda a largura */
+}
+
+/* Exemplo de layout com Flexbox */
+.flex-container {
+    display: flex; /* Ativa o flexbox */
+    justify-content: space-around; /* Distribui os itens com espaço ao redor */
+    align-items: center; /* Alinha os itens verticalmente */
+    margin-top: 20px; /* Espaço acima */
+}
+
+/* Estiliza os itens dentro do flexbox */
+.flex-item {
+    background-color: #dcdcdc; /* Cor de fundo cinza claro */
+    padding: 20px; /* Espaçamento interno */
+    border-radius: 8px; /* Cantos arredondados */
+    width: 30%; /* Largura relativa */
+    text-align: center; /* Centraliza o texto */
+}
+
+/* Exemplo de layout com Grid */
+.grid-container {
+    display: grid; /* Ativa o grid */
+    grid-template-columns: repeat(3, 1fr); /* Cria 3 colunas iguais */
+    gap: 20px; /* Espaço entre os itens */
+    margin-top: 20px; /* Espaço acima */
+}
+
+/* Estiliza os itens dentro do grid */
+.grid-item {
+    background-color: #fafad2; /* Cor de fundo amarelo claro */
+    padding: 20px; /* Espaçamento interno */
+    border: 1px solid #ccc; /* Borda leve */
+    border-radius: 5px; /* Cantos arredondados */
+    text-align: center; /* Centraliza o texto */
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 768px) {
+    .flex-container {
+        flex-direction: column; /* Altera para coluna em telas pequenas */
+    }
+    .grid-container {
+        grid-template-columns: 1fr; /* Uma coluna em telas pequenas */
+    }
+}
